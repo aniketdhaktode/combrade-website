@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("rEyz-Y3L3ek8oK-ov");
+  })();
+</script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Together COMARADE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+          <img src="images/logo.png" alt="Logo" />
+          <span>Together <strong>COMARADE</strong></span>
+        </div>
+
+      
+        <nav>
+          
+          <ul class="nav-menu">
+            <li class="dropdown">
+              <a href="#">Safety ▾</a>
+              <ul class="dropdown-menu">
+                <li><a href="#learn-section">Learn</a></li>
+                <li><a href="#notes-section">Notes</a></li>
+                <li><a href="#videos-section">Videos</a></li>
+                <li><a href="#know-your-law-section">Know Your Law</a></li>
+                
+              </ul>
+            </li>
+            <li class="dropdown">
+  <a href="#">Donate ▾</a>
+  <ul class="dropdown-menu">
+    <li><a href="#" class="coming-soon">Donate Money</a></li>
+    <li><a href="#" class="coming-soon">Donate Clothes</a></li>
+    <li><a href="#" class="coming-soon">Donate Food</a></li>
+  </ul>
+</li>
+
+        <!-- Category Dropdown -->
+<li class="dropdown">
+  <a href="#">Category ▾</a>
+  <ul class="dropdown-menu">
+    <li><a href="#" class="trigger-help" data-source="police">Police Station</a></li>
+    <li><a href="#" class="trigger-help" data-source="hospital">Hospital</a></li>
+  </ul>
+  
+  
+</li>
+
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+          
+        </nav>
+      </header>
+      
+
+  <section class="hero-slider">
+    <div class="slides">
+      <img src="images/image1.jpg" class="slide active" />
+      <img src="images/image2.jpg" class="slide" />
+      <img src="images/image3.png" class="slide" />
+      <img src="images/image4.jpg" class="slide" />
+      <img src="images/image5.jpg" class="slide" />
+    </div>
+    <div class="dots">
+      <span class="dot active" onclick="showSlide(0)"></span>
+      <span class="dot" onclick="showSlide(1)"></span>
+      <span class="dot" onclick="showSlide(2)"></span>
+      <span class="dot" onclick="showSlide(3)"></span>
+      <span class="dot" onclick="showSlide(4)"></span>
+    </div>
+    </div>
+  </section>
+  <section class="safety-features">
+  <h2>Safety Features</h2>
+  <div class="feature-boxes">
+    <div class="feature-card">
+      <h3>Location Sharing</h3>
+      <p>Send your location to trusted contacts instantly.</p>
+      <button id="sendLocation">📍 Send My Location</button>
+
+    </div>
+
+    <div class="feature-card">
+      <h3>Emergency Alerts</h3>
+      <p>Trigger SMS and email alerts in one tap.</p>
+      <button id="sendAlert">🚨 Send Alert</button>
+
+    </div>
+
+    <div class="feature-card">
+      <h3>Help Centers</h3>
+      <p>Find nearby police stations.</p>
+      <button id="callHelp">🚨 Call To Help</button>
+
+      
+    </div>
+  </div>
+</section>
+
+  
+  
+ 
+  <!-- Registration Popup -->
+<div id="registrationModal" class="modal">
+  <div class="modal-content">
+    <h2>Registration Form</h2>
+    <form id="registerForm">
+      <input type="text" id="userName" placeholder="Your Name" required />
+      <input type="email" id="userEmail" placeholder="Your Email" required />
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+<script type="module">
+  import emailjs from 'https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js';
+  emailjs.init("e13qFr21nd7jzLeWb");
+  window.emailjs = emailjs;
+</script>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+
+
+</div>
+<script>
+  (function() {
+    emailjs.init("e13qFr21nd7jzLeWb"); // Your user/public key
+  })();
+</script>
+<!-- Animated Popup Message -->
+<div id="popupMessage" class="popup-message">
+  🚧 This feature is coming soon!
+</div>
+<script src="script.js"></script>
+</body>
+
+
+<section class="safety-section">
+  <h2 class="section-title">Ensure Safety and Protection</h2>
+  <div class="safety-container">
+    <!-- Left Quote Panel -->
+    <div class="safety-left">
+      <img src="images/safety poster.jpg" alt="Profile Flower Image" class="profile-img">
+      <div class="quote-content">
+       
+        <p class="quote-text">We realize the importance of our voice when we are silenced.</p>
+        <h3 class="quote-author">Think! Then act!</h3>
+        <p class="quote-sub">Zero compromise towards safety</p>
+      
+      </div>
+    </div>
+
+    <!-- Right Info Panel -->
+    <div class="safety-right">
+      <div class="info-block">
+        <img src="images/safe tranport.jpg" alt="Safe Transport" class="circle-img" />
+        <h3>Safe Transportation</h3>
+        <p>Providing safe transportation options, such as women-only ride-sharing services or well-lit and monitored public transportation, can help reduce the risk of harassment or assault while commuting.</p>
+      </div>
+
+      <div class="info-block">
+        <img src="images/defence training.jpg" alt="Self Defense" class="circle-img" />
+        <h3>Self-defense training</h3>
+        <p>Equipping women with self-defense techniques empowers them to protect themselves and feel more confident in their ability to handle dangerous situations.</p>
+      </div>
+
+      <div class="info-block">
+        <img src="images/support.jpg" alt="Community Support" class="circle-img" />
+        <h3>Community Support</h3>
+        <p>Women’s shelters, hotlines, and support groups provide a safe and supportive space for women who have experienced violence or abuse, and can help them access the resources and support they need to heal and move forward.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="empowerment-section">
+  <h2 class="empowerment-title">Women Empowerment Programs</h2>
+  <div class="empowerment-image">
+    <img src="images/womenempowerment.jpg" alt="Empowered Women" />
+  </div>
+  <div class="empowerment-content">
+    <div class="empowerment-column">
+      <p><strong>Financial Support:</strong> We offer stipends and financial assistance to women actively participating in our skills training programs...</p>
+      <p><strong>Mentorship and Guidance:</strong> We provide mentorship and guidance to help women navigate various challenges...</p>
+      <p><strong>Skills Training:</strong> We provide extensive training in diverse areas such as coding, entrepreneurship, leadership...</p>
+    </div>
+    <div class="empowerment-column">
+      <p><strong>Higher Education Scholarships:</strong> We believe in the power of education and offer scholarships specifically designed...</p>
+      <p><strong>Community Building:</strong> We foster a strong sense of community among the women in our programs...</p>
+    </div>
+  </div>
+</section>
+
+<section class="services-section">
+  <h2 class="services-title">Our Services</h2>
+  <div class="services-container">
+    <!-- Donations Card -->
+    <div class="service-card black-card">
+      <h3>Donations</h3>
+      <p>
+        We donate food, clothes, and money to support the personal development of disadvantaged women.
+        Our aim to uplift their living and improve their conditions.
+      </p>
+      <video controls>
+        <source src="Videos/donation.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <!-- Safety Tips Card -->
+    <div class="service-card white-card">
+      <h3>Safety Tips and Tricks</h3>
+      <p>
+        We offer valuable free safety tips and tricks to help women stay informed, empowered, and confident in their daily lives.
+      </p>
+      <video controls>
+        <source src="Videos/tipsandtrick.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <!-- Consultants Card -->
+    <div class="service-card white-card">
+      <h3>App WORKS</h3>
+      <p>
+        We provide video for <span class="highlight">how actual app work</span> this is best for location tracking.
+      </p>
+      <video controls>
+        <source src="Videos/appworks.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+  </div>
+</section>
+<section id="learn-section" style="padding: 50px; background: #111; color: white;">
+  <h2 style="color: #ff3b3f;">Learn</h2>
+  <p>Learn safety techniques, self-defense, and awareness tips designed to empower women in real-life situations.</p>
+</section>
+
+<section id="notes-section" style="padding: 50px; background: #1a1a1a; color: white;">
+  <h2 style="color: #ff3b3f;">Notes</h2>
+  <p>Access downloadable guides and quick-reference PDFs on women's safety, emergency contacts, and awareness checklists.</p>
+</section>
+
+<section id="videos-section" style="padding: 50px; background: #222; color: white;">
+  <h2 style="color: #ff3b3f;">Videos</h2>
+  <p>Watch curated videos that teach you how to respond to emergency situations, use safety apps, and share your location.</p>
+</section>
+
+<section id="know-your-law-section" style="padding: 50px; background: #111; color: white;">
+  <h2 style="color: #ff3b3f;">Know Your Law</h2>
+  <ul style="line-height: 1.8;">
+    <li><strong>Equal Pay:</strong> Equal pay for equal work (Equal Remuneration Act).</li>
+    <li><strong>Workplace Safety:</strong> Protection from sexual harassment (2013 Act).</li>
+    <li><strong>Maternity Rights:</strong> 26 weeks of paid leave under law.</li>
+    <li><strong>Inheritance Rights:</strong> Equal rights in parental property.</li>
+    <li><strong>Domestic Protection:</strong> The Domestic Violence Act offers protection.</li>
+    <li><strong>Free Legal Aid:</strong> Available under Legal Services Authority Act.</li>
+  </ul>
+</section>
+
+
+<section id="about" class="about-section">
+  <h2 class="section-title">About Us</h2>
+  <div class="about-container">
+    <img src="images/aboutus1.jpg" alt="Together COMARADE About Image" class="about-img" />
+    <div class="about-text">
+      <p>
+        Welcome to <strong>Together COMARADE</strong>, an organization focused on ensuring safety, empowerment, and transformation for women. We were founded to build a future where women live fearlessly and with dignity.
+      </p>
+      <p>
+        Our story began when our founder faced a distressing experience that sparked a mission—to never let another woman feel alone or unsafe. What started as a personal journey turned into a collective movement.
+      </p>
+      <p>
+        We provide essential services like safe transportation, self-defense awareness, legal assistance, and mental wellness support. Additionally, we empower women with scholarships, job training, and resources to rebuild their lives.
+      </p>
+      <p>
+        With your support, we can continue to create safe spaces and stronger communities. <em>“Zero Compromise on Safety”</em> isn’t just our motto—it’s our commitment.
+      </p>
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact-section">
+  <div class="contact-content">
+    <h1>Contact Us</h1>
+    <p>Thank you for your interest in contacting <strong>Together COMARADE</strong>, a women's safety and transformation organization dedicated to creating a safer world for women. We are committed to helping women feel empowered and secure in their daily lives, and we welcome any questions or inquiries you may have.</p>
+    <p>If you have any questions about our transportation services, safety tips and tricks, or mental health consultants, please don’t hesitate to reach out. Our trained team is here to support you and provide you with the resources you need to stay safe and confident.</p>
+    <p>We also welcome any feedback or suggestions you may have about our services. We are always looking for ways to improve and better serve our community, and we value your input.</p>
+    <p>To contact us, please fill out the form on our website or send an email to our customer service team. We will respond to your inquiry as soon as possible.</p>
+  </div>
+
+  <div class="contact-form">
+    <h2>Contact Us</h2>
+   <form id="contactForm">
+  <label for="name">Name</label>
+  <input type="text" id="name" name="user_name" required />
+
+  <label for="email">Email</label>
+  <input type="email" id="email" name="user_email" required />
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+
+  <button type="submit">Send Message</button>
+</form>
+
+  </div>
+</section>
+
+<script src="contact.us"></script>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-col footer-brand">
+      <img src="images/logo.png" alt="Logo" class="footer-logo" />
+      <h2>TogetherCOMARADE</h2>
+      <p>zero compromise toward safety</p>
+     
+    </div>
+
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Safety</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Consultant</a></li>
+        <li><a href="#">Donate</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="#">Women Empowerment</a></li>
+        <li><a href="#">Higher Studies</a></li>
+      </ul>
+      <div class="search-box">
+        <input type="text" placeholder="Search" />
+        <button>Search</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>©Copyright 2025 TogetherCOMARADE All Rights Reserved | Designed with love ❤️INDIA</p>
+  </div>
+</footer>
+
